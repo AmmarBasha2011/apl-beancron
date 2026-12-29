@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة beancron للغة APL
 
 مكتبة beancron للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `beancron`.
